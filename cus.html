@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VIP Jacket Shop — Contact Us</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="./static3/bootstrap.min.css" />
+    <style>
+      .navbar-brand img {
+        width: 80px;
+        height: 70px;
+      }
+      .footer-top {
+        background: #0f1724;
+        color: #cbd5e1;
+        padding: 3rem 0;
+      }
+      .search-input {
+        max-width: 520px;
+      }
+      .h4 {
+        color: #4a6fa5;
+        font-weight: bold;
+      }
+      .h5 {
+        color: #4a6fa5;
+        font-weight: bold;
+      }
+      .h5::after {
+        display: block;
+        content: '';
+        width: 80px;
+        height: 5px;
+        background-color: orange;
+        margin-top: 10px;
+      }
+      .h4::after {
+        display: block;
+        content: '';
+        width: 80px;
+        height: 5px;
+        background-color: orange;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top py-3"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html"
+          ><img src="./image3/h.png" alt="" />VIP Jackets</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 dropdown">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#products">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#gallery">Gallery</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                data-bs-toggle="dropdown"
+                href="#pages"
+                >Pages</a
+              >
+              <div class="dropdown-menu">
+                <a href="aus.html" class="dropdown-item">AboutUs</a>
+                <a href="cus.html" class="dropdown-item">ContactUs</a>
+              </div>
+            </li>
+          </ul>
+
+          <form class="d-flex align-items-center me-3" onsubmit="return false;">
+            <input
+              id="searchBox"
+              class="form-control search-input me-2"
+              type="search"
+              placeholder="Search jackets, brand, color..."
+              aria-label="Search"
+            />
+            <button
+              id="searchBtn"
+              class="btn btn-outline-secondary"
+              type="button"
+            >
+              <i class="fa fa-search"></i>
+            </button>
+          </form>
+
+          <div class="d-flex align-items-center">
+            <a
+              class="btn btn-outline-primary me-2 d-none d-lg-inline"
+              href="#subscribe"
+              >Subscribe</a
+            >
+            <button
+              class="btn btn-primary position-relative"
+              id="cartBtn"
+              data-bs-toggle="modal"
+              data-bs-target="#cartModal"
+            >
+              <i class="fa fa-shopping-cart"></i>
+              <span
+                id="cartCount"
+                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                >0</span
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-dark text-white text-center py-5">
+      <div class="container">
+        <h1 class="display-4 fw-bold">Premium Jackets for Every Season</h1>
+        <p class="lead">Style, Comfort, and Durability — All in One Jacket</p>
+        <a href="#ReadMore" class="btn btn-warning btn-lg mt-3">ReadMore</a>
+      </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="bg-dark text-white py-5">
+      <div class="container">
+        <div class="row mb-4 text-center">
+          <h2 class="fw-bold">Contact Us</h2>
+          <p class="text-light">Have questions? We’d love to hear from you.</p>
+        </div>
+        <div class="row">
+          <!-- Contact Info -->
+          <div class="col-md-5 mb-4">
+            <h5 class="fw-bold mb-3">Get In Touch</h5>
+            <p>
+              <i class="fas fa-map-marker-alt me-2"></i> 123 Jacket Street,
+              Fashion City
+            </p>
+            <p><i class="fas fa-phone me-2"></i> +92 300 1234567</p>
+            <p><i class="fas fa-envelope me-2"></i> support@jacketstore.com</p>
+            <div class="mt-3">
+              <a href="#" class="text-white me-3"
+                ><i class="fab fa-facebook fa-lg"></i
+              ></a>
+              <a href="#" class="text-white me-3"
+                ><i class="fab fa-instagram fa-lg"></i
+              ></a>
+              <a href="#" class="text-white"
+                ><i class="fab fa-twitter fa-lg"></i
+              ></a>
+            </div>
+          </div>
+          <!-- Contact Form -->
+          <div class="col-md-7">
+            <form id="contact-form">
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="name" class="from-label d-none"></label>
+                  <input
+                    type="text"
+                    id="from_name"
+                    name="from_name"
+                    class="form-control"
+                    placeholder="Your Name"
+                    required
+                  />
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="email" class="from-label d-none"></label>
+                  <input
+                    type="email"
+                    id="user_email"
+                    name="user_email"
+                    class="form-control"
+                    placeholder="Your Email"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="subject" class="from-label d-none"></label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  class="form-control"
+                  placeholder="Subject"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="message" class="from-label d-none"></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  class="form-control"
+                  placeholder="Your Message"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-warning">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section bg-dark text-light mb-4 py-5">
+      <div class="container">
+        <div class="section-title py-3">
+          <h2 class="text-center mb-3">Find Our Store</h2>
+        </div>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.6214657587095!2d-74.00594934894815!3d40.72551664252205!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259eb7d1aa8a7%3A0x69fb7b27b1ff5b1d!2sStrand%20Book%20Store!5e0!3m2!1sen!2sus!4v1678889970333!5m2!1sen!2sus"
+            allowfullscreen=""
+            loading="lazy"
+            style="width: 100%; height: 50vh; border-radius: 11px 5px"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER TOP -->
+    <footer class="footer-top mt-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <h5 class="fw-bold">VIP Jackets</h5>
+            <p class="small text-light">
+              Premium jackets for every season. Free returns & secure checkout.
+            </p>
+          </div>
+          <div class="col-md-2 mb-3">
+            <h6>Links</h6>
+            <ul class="list-unstyled small">
+              <li>
+                <a class="text-decoration-none text-light" href="#products"
+                  >Products</a
+                >
+              </li>
+              <li>
+                <a class="text-decoration-none text-light" href="#gallery"
+                  >Gallery</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-3 mb-3">
+            <h6>Contact</h6>
+            <small class="text-light"
+              >support@vipjackets.example<br />+92 300 0000000</small
+            >
+          </div>
+          <div class="col-md-3 mb-3">
+            <h6>Follow</h6>
+            <div class="d-flex gap-2">
+              <i class="fa-brands fa-instagram"></i
+              ><i class="fa-brands fa-facebook"></i
+              ><i class="fa-brands fa-twitter"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- SCRIPTS -->
+    <script src="../static/bootstrap.bundle.min.js"></script>
+    <script>
+      (function () {
+        emailjs.init('zpKJJliVaYHo1NFpR');
+      })();
+
+      document
+        .getElementById('contact-form')
+        .addEventListener('submit', function (event) {
+          event.preventDefault();
+
+          emailjs.sendForm('service_86ou475', 'template_wmpz7pn', this).then(
+            () => {
+              alert('Message sent successfully!');
+            },
+            (error) => {
+              alert('Failed to send message. Please try again.');
+              console.log(error);
+            }
+          );
+        });
+    </script>
+  </body>
+</html>
